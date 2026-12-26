@@ -374,6 +374,10 @@ body{overflow-wrap:break-word}
 .sku-cta:hover{background:#162d4a}
 .sku-note{margin:0;font-size:12px;color:#5a6578;line-height:1.45}
 @media (max-width:860px){.sku-est{padding:22px 18px}.sku-est-grid{grid-template-columns:1fr}.sku-svc-grid{grid-template-columns:1fr}}
+
+.sku-copy-btn{display:block;width:100%;margin-top:10px;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-weight:700;cursor:pointer;text-align:center;transition:background .15s,border-color .15s}
+.sku-copy-btn:hover{background:rgba(255,255,255,.16);border-color:#d4af37}
+.sku-copy-status{display:block;min-height:18px;margin-top:6px;font-size:12px;color:#e8c766;text-align:center}
 </style>
 </head>
 <body>
@@ -461,6 +465,8 @@ body{overflow-wrap:break-word}
         <span class="sku-total-price" id="sku-total-out">$122</span>
       </div>
       <a class="sku-cta" id="sku-mailto-cta" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20Instant%20Quote%20-%2015%20SKUs%20Pure%20White%20Cutout">Email This Estimate &rarr;</a>
+      <button type="button" class="sku-copy-btn" id="sku-copy-btn">Copy Inquiry Brief (for Gmail / Outlook)</button>
+      <span class="sku-copy-status" id="sku-copy-status" aria-live="polite"></span>
       <p class="sku-note">Need a quick quality check first? Start with our flat $25 Paid Pilot (3 SKUs) or email 1 photo for a free 24h sample retouch. PayPal USD Invoice; 0 calls.</p>
     </div>
   </div>
@@ -518,7 +524,8 @@ body{overflow-wrap:break-word}
 <details><summary>How do I get a free sample?</summary><p>Email one product photo or a product URL to <a href="mailto:pixelcraft.commerce.studio@gmail.com">pixelcraft.commerce.studio@gmail.com</a>. We'll send you one finished sample image at no cost. There's no obligation to order a pack or continue with a project.</p></details>
 <details><summary>When and how do I pay?</summary><p>Once you've reviewed and approved your preview, we'll email you a PayPal business invoice in USD. You pay only for the project you approved, with no subscription or recurring charges.</p></details>
 </div></section>
-</main><footer class="footer wrap"><div class="brand"><span>PC/</span><b>PixelCraft Commerce Studio</b></div><p><a href="mailto:pixelcraft.commerce.studio@gmail.com">pixelcraft.commerce.studio@gmail.com</a></p><p>© 2026 PixelCraft Commerce Studio · Remote ecommerce imagery · <a href="./privacy/">Privacy Policy</a></p><div class="seo-vertical-links" style="margin-top:12px;font-size:13px;opacity:.9">Dedicated Services: <a href="samples/">Before &amp; After Samples</a> &middot; <a href="amazon-product-photo-editing/">Amazon Product Photo Editing</a> &middot; <a href="beauty-jewelry-retouching/">Beauty &amp; Jewelry Retouching</a></div> </footer>
+</main><footer class="footer wrap"><div class="brand"><span>PC/</span><b>PixelCraft Commerce Studio</b></div><p><a href="mailto:pixelcraft.commerce.studio@gmail.com">pixelcraft.commerce.studio@gmail.com</a></p><p>© 2026 PixelCraft Commerce Studio · Remote ecommerce imagery · <a href="./privacy/">Privacy Policy</a></p><div class="seo-vertical-links" style="margin-top:12px;font-size:13px;opacity:.9">Dedicated Services: <a href="samples/">Before &amp; After Samples</a> &middot; <a href="amazon-product-photo-editing/">Amazon Product Photo Editing</a> &middot; <a href="beauty-jewelry-retouching/">Beauty &amp; Jewelry Retouching</a></div>
+</footer>
 <script src="script.js?v=cb025"></script>
 <script id="cb056-estimator-script">
 (function(){
@@ -535,6 +542,10 @@ body{overflow-wrap:break-word}
   var totalOut = document.getElementById('sku-total-out');
   var badgeOut = document.getElementById('sku-tier-badge');
   var ctaLink = document.getElementById('sku-mailto-cta');
+  var copyBtn = document.getElementById('sku-copy-btn');
+  var copyStatus = document.getElementById('sku-copy-status');
+  var lastBriefText = '';
+
 
   var currentService = 'Pure White Cutout';
   var baseRate = 9;
@@ -587,6 +598,7 @@ body{overflow-wrap:break-word}
       + '- Target Turnaround: ' + eta + '\n'
       + '- Store / Product Link: \n\nPlease reply with next steps (or let me know if I can send 1 photo for a free sample retouch first).\n\nThanks!';
     ctaLink.setAttribute('href', 'mailto:pixelcraft.commerce.studio@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body));
+    lastBriefText = 'To: pixelcraft.commerce.studio@gmail.com\nSubject: ' + subj + '\n\n' + body;
 
     presets.forEach(function(p){
       p.classList.toggle('is-active', parseInt(p.getAttribute('data-sku'), 10) === qty);
@@ -611,6 +623,36 @@ body{overflow-wrap:break-word}
   });
 
   slider.addEventListener('input', calc);
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var txt = lastBriefText || 'To: pixelcraft.commerce.studio@gmail.com';
+      function done() {
+        copyBtn.textContent = 'Copied Inquiry Brief!';
+        if (copyStatus) copyStatus.textContent = 'Copied to clipboard. Paste directly into Gmail or Outlook.';
+        setTimeout(function(){
+          copyBtn.textContent = 'Copy Inquiry Brief (for Gmail / Outlook)';
+          if (copyStatus) copyStatus.textContent = '';
+        }, 3200);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(done).catch(function(){
+          var ta = document.createElement('textarea');
+          ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch(e) {}
+          document.body.removeChild(ta); done();
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch(e) {}
+        document.body.removeChild(ta); done();
+      }
+    });
+  }
+
   calc();
 })();
 </script>
