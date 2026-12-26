@@ -1,0 +1,26 @@
+# PixelCraft Commerce Studio
+
+> Remote B2B e-commerce product photo retouching studio for Amazon, Shopify, DTC, beauty, and jewelry brands. 100% written asynchronous email workflow with transparent USD batch pricing via PayPal Invoice.
+
+## Core Services
+- **Amazon Product Photo Editing**: Pure-white RGB(255,255,255) background cutouts, crisp edge masking, consistent margins, and marketplace-ready JPG exports.
+- **Beauty & Jewelry Retouching**: Micro-dust cleanup, metallic and glass glare control, natural reflection preservation, and sRGB color accuracy across SKU variants.
+- **Shopify & DTC Storefront Retouching**: Unified collection-grid cropping, matched shadow direction and exposure, preserved material textures, and fast-loading WebP + JPG exports named by SKU and view.
+
+## Transparent USD Batch Pricing (PayPal USD Invoice)
+- **Paid Pilot**: $25 USD for 3 SKUs (1 business day async turnaround)
+- **Growth Pack**: $199 USD for 15 SKUs (2 business days async turnaround)
+- **Brand Catalog Pack**: $499 USD for 45 SKUs (3 business days async turnaround)
+
+## Workflow & Contact
+- **Workflow**: 100% written asynchronous brief, sample check, and batch delivery via email (no phone or video calls required).
+- **Contact**: pixelcraft.commerce.studio@gmail.com
+- **Owner**: Alan Lin
+
+## Public Pages
+- [Home & Interactive SKU Estimator](https://longlin1120.github.io/pixelcraft-commerce-studio/): Overview, transparent USD packages, interactive SKU batch estimator, and Copy Inquiry Brief tool.
+- [Before/After Sample Gallery](https://longlin1120.github.io/pixelcraft-commerce-studio/samples/): Illustrative e-commerce retouching samples across pure-white cutouts, beauty/jewelry, and storefront consistency.
+- [Amazon Product Photo Editing](https://longlin1120.github.io/pixelcraft-commerce-studio/amazon-product-photo-editing/): Pure-white RGB(255,255,255) cutout standards, workflow, and B2B buyer FAQs for Amazon sellers.
+- [Beauty & Jewelry Retouching](https://longlin1120.github.io/pixelcraft-commerce-studio/beauty-jewelry-retouching/): Glare control, dust cleanup, texture preservation, and B2B buyer FAQs for beauty and jewelry brands.
+- [Shopify & DTC Product Photo Retouching](https://longlin1120.github.io/pixelcraft-commerce-studio/shopify-dtc-product-photo-retouching/): Collection grid alignment, sRGB variant color matching, WebP/JPG exports, and B2B buyer FAQs for Shopify DTC brands.
+- [Privacy Policy](https://longlin1120.github.io/pixelcraft-commerce-studio/privacy/): Client asset confidentiality and data handling policy.
