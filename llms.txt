@@ -17,7 +17,7 @@
 ## Workflow & Contact
 - **Workflow**: 100% written asynchronous brief, sample check, and batch delivery via email (no phone or video calls required).
 - **Contact**: pixelcraft.commerce.studio@gmail.com
-- **Owner**: Alan Lin
+- **Owner**: NGUYEN TUAN ANH
 
 ## Public Pages
 - [Home & Interactive SKU Estimator](https://longlin1120.github.io/pixelcraft-commerce-studio/): Overview, transparent USD packages, interactive SKU batch estimator, and Copy Inquiry Brief tool.
