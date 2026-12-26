@@ -18,15 +18,15 @@ const cases = [
 
 function renderCases() {
   document.querySelector('#cases').innerHTML = cases.map((c, i) =>
-    `<article class="case-card"><div class="case-image"><img loading="lazy" src="assets/case-${String(i + 1).padStart(2, '0')}.webp" alt="${c[1]} ecommerce product photography"></div><div class="case-meta"><span class="num">CASE ${c[0]}</span><h3>${c[1]}</h3><p>${c[2]} · ${c[3]}</p></div></article>`
+    `<article class="case-card"><div class="case-image"><img loading="lazy" src="assets/case-${String(i + 1).padStart(2, '0')}.webp?v=cb025" alt="${c[1]} ecommerce product photography"></div><div class="case-meta"><span class="num">CASE ${c[0]}</span><h3>${c[1]}</h3><p>${c[2]} · ${c[3]}</p></div></article>`
   ).join('');
 }
 
 document.querySelector('#emailCta').addEventListener('click', () => {
-  const n = document.querySelector('#name').value || 'there';
-  const need = document.querySelector('#need').value || 'I would like a free 1-image test edit.';
-  const subject = encodeURIComponent('PixelCraft free 1-image test edit request');
-  const body = encodeURIComponent(`Hello PixelCraft,\n\nName / Brand: ${n}\nProduct / Brief: ${need}\n\nThank you.`);
+  const n = document.querySelector('#name').value || 'Not provided';
+  const need = document.querySelector('#need').value || 'I would like to book the $25 Paid Pilot (3 SKUs, 24-48h Async Delivery, PayPal USD).';
+  const subject = encodeURIComponent('PixelCraft $25 Paid Pilot (3 SKUs, 24-48h Async Delivery, PayPal USD) request');
+  const body = encodeURIComponent(`Hello PixelCraft,\n\nRequested service: $25 Paid Pilot (3 SKUs, 24-48h Async Delivery, PayPal USD)\nName / Brand: ${n}\nProduct / Brief: ${need}\n\nThank you.`);
   location.href = `mailto:pixelcraft.commerce.studio@gmail.com?subject=${subject}&body=${body}`;
 });
 

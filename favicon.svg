@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PixelCraft">
+<rect width="64" height="64" rx="13" fill="#0F172A"/>
+<path fill="#F5F1EB" fill-rule="evenodd" d="M10,17 L27,17 L32,22 L32,32 L27,37 L17,37 L17,47 L10,47 Z M17,24 L17,30 L25,30 L25,24 Z"/>
+<path fill="#E8B86D" d="M40,17 L55,17 L55,25 L42,25 L42,39 L55,39 L55,47 L40,47 L35,42 L35,22 Z"/>
+</svg>
