@@ -59,6 +59,84 @@
 .pricing-marketplaces{align-items:flex-start;flex-direction:column;gap:12px}
 }
 </style>
+<style id="fl033-mobile">
+#top,#work,#contact{scroll-margin-top:16px}
+@media(max-width:760px){
+.wrap,.topbar{width:calc(100% - 32px)}
+body{overflow-wrap:break-word}
+.topbar{padding:4px 0;gap:0}
+.topbar .brand{width:max-content;min-height:44px}
+.topbar nav{gap:4px;font-size:12px;letter-spacing:.02em;color:#514b45}
+.topbar nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 2px}
+.hero{padding:30px 0 32px}
+.hero-copy{min-width:0}
+.eyebrow{font-size:11px;line-height:1.5;letter-spacing:.06em;margin-bottom:14px;color:#a34b28}
+.light .eyebrow{color:#ef9a70}
+.hero h1{font-size:clamp(38px,11.5vw,54px);line-height:1.02;letter-spacing:-.055em;margin-bottom:18px}
+.hero h1 em,h2 em{color:#b85d35}
+.dark h2 em{color:#e58b62}
+.lede{font-size:16px;line-height:1.6;color:#514b45;margin:0}
+.hero-actions{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:24px}
+.button{min-height:48px;font-size:15px;line-height:1.35;text-align:center;touch-action:manipulation}
+.hero-actions .primary{width:100%;background:#a94f2c;color:#fff}
+.hero-actions .text-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-size:15px;border-bottom:0;padding:0;text-decoration:underline;text-underline-offset:4px}
+.hero-offer{font-size:14px;line-height:1.5;margin-top:8px}
+.hero-note{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 0;padding:16px 0 0;border-left:0;border-top:1px solid var(--line);font-size:14px;line-height:1.5;color:#514b45}
+.hero-note>span,.hero-note .rule{display:none}
+.hero-note p,.hero-note .small{margin:0;font-size:14px}
+.proof{padding:22px 0;gap:18px 12px}
+.proof small{font-size:13px;color:#514b45}
+.section{padding:52px 0}
+.section-head{margin-bottom:24px}
+.section h2,.contact h2{font-size:36px;line-height:1.08;letter-spacing:-.045em}
+.section-intro{font-size:16px;line-height:1.6;margin-top:16px;color:#514b45}
+.light .section-intro{color:#d0ccc5}
+.case-rail{max-width:100%;gap:12px;overscroll-behavior-x:contain;padding-bottom:12px}
+.case-card{width:88%;min-width:88%}
+.case-image{border-radius:6px}
+.case-image:after{font-size:11px}
+.case-meta{padding:12px 0 16px}
+.case-meta .num{font-size:12px;color:#a34b28}
+.case-meta h3{font-size:19px;letter-spacing:-.02em}
+.case-meta p{font-size:15px;line-height:1.55;color:#514b45}
+.pricing-grid{gap:16px}
+.pricing-card{padding:22px 20px}
+.pricing-top{min-height:24px;margin-bottom:12px}
+.pricing-badge{font-size:12px}
+.pricing-card h3{font-size:24px;line-height:1.2;margin-bottom:12px;letter-spacing:-.025em}
+.pricing-price{font-size:52px;margin-bottom:14px}
+.pricing-price span{font-size:14px;color:#514b45}
+.recommended .pricing-price span,.recommended .pricing-desc{color:#dce2e9}
+.pricing-desc{font-size:16px;line-height:1.55;margin-bottom:18px;color:#514b45}
+.pricing-card ul{padding:18px 0 4px;margin-bottom:20px}
+.pricing-card li{font-size:16px;line-height:1.5;padding-bottom:10px}
+.pricing-button{min-height:50px;font-size:14px;letter-spacing:0;padding:13px 6px}
+.pricing-marketplaces{margin-top:22px;font-size:15px;line-height:1.55;gap:4px}
+.pricing-marketplaces .links a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-size:15px}
+.steps p{font-size:16px;line-height:1.6;color:#514b45}
+.contact{padding:52px 0}
+.contact-card{padding:22px 20px;margin-top:26px}
+.contact-card label span{font-size:12px;color:#514b45}
+.contact-card input,.contact-card textarea{font-size:16px;min-height:48px}
+#emailCta{background:#a94f2c;color:#fff}
+.contact-card small{display:block;font-size:13px;line-height:1.5;color:#514b45}
+.contact-direct{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;padding:10px 12px;border:1px solid #171717;border-radius:3px;font-size:15px;font-weight:700;text-align:center;line-height:1.4}
+.faq{padding-top:0}
+.faq-list details{padding:4px 0}
+.faq-list summary{min-height:52px;padding:13px 28px 13px 0;position:relative;list-style:none;font-size:16px;line-height:1.5;cursor:pointer;touch-action:manipulation}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";position:absolute;right:4px;top:11px;font-size:22px;line-height:1.2}
+.faq-list details[open]>summary:after{content:"−"}
+.faq-list details p{font-size:16px;line-height:1.6;color:#514b45;margin:0 0 14px}
+.footer{font-size:13px;color:#514b45;gap:4px}
+.footer p{margin:0}
+.footer p a{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+}
+@media(min-width:761px){
+.contact-direct{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;padding:10px 12px;border:1px solid #171717;border-radius:3px;font-size:13px;font-weight:700;text-align:center}
+}
+@media(max-width:760px){.hero .eyebrow{font-size:11px;letter-spacing:0}}
+</style>
 </head>
 <body>
 <header class="topbar"><a class="brand" href="#top"><span>PC/</span><b>PixelCraft</b></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></header>
@@ -74,27 +152,27 @@
 <div class="pricing-price">$25<span>USD / one-time</span></div>
 <p class="pricing-desc">Start with three products and review our work before booking a larger package.</p>
 <ul><li>3 SKUs</li><li>24–48h Async Delivery</li><li>Pure White (#FFFFFF) + Lifestyle / Retouch</li><li>PayPal USD Invoice</li></ul>
-<a class="button pricing-button" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20%2425%20Paid%20Pilot%20(3%20SKUs)&amp;body=Hi%20Alan%2C%0A%0AI%27d%20like%20to%20start%20the%20%2425%20Paid%20Pilot%20(3%20SKUs).%0A%0AStore%20URL%3A%20%0AProduct%20type%3A%20%0ANotes%3A%20">Start the $25 Paid Pilot →</a>
+<a class="button pricing-button" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20%2425%20Paid%20Pilot%20%283%20SKUs%29&amp;body=Hi%20Alan%2C%20I%20would%20like%20to%20start%20the%20%2425%20Paid%20Pilot%20%283%20SKUs%29.%0A%0A1.%20Store%20URL%3A%0A2.%203%20Product%20Links%20or%20Photos%3A%0A3.%20Preferred%20Style%20%28Pure%20White%20%23FFFFFF%20%2F%20Studio%20Lifestyle%20%2F%20Glare%20Retouch%29%3A">Start the $25 Paid Pilot →</a>
 </article><article class="pricing-card">
 <div class="pricing-top"><span class="pricing-number">02</span></div>
 <h3>Growth Pack</h3>
 <div class="pricing-price">$199<span>USD / one-time</span></div>
 <p class="pricing-desc">A complete visual set for your growing product range.</p>
 <ul><li>15 SKUs</li><li>Full Amazon / Shopify Main + Lifestyle Set</li><li>Consistent Lighting, Color &amp; Cropping</li><li>PayPal USD Invoice</li></ul>
-<a class="button pricing-button" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20%24199%20Growth%20Pack%20%2815%20SKUs%29&amp;body=Hi%20Alan%2C%0A%0AI%27d%20like%20to%20start%20the%20%24199%20Growth%20Pack%20%2815%20SKUs%29.%0A%0AStore%20URL%3A%20%0AProduct%20type%3A%20%0ANotes%3A%20">Book the $199 Growth Pack →</a>
+<a class="button pricing-button" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20%24199%20Growth%20Pack%20%2815%20SKUs%29&amp;body=Hi%20Alan%2C%20I%20would%20like%20to%20book%20the%20%24199%20Growth%20Pack%20%2815%20SKUs%29.%0A%0A1.%20Store%20URL%3A%0A2.%20Product%20Collection%20%2F%20SKU%20Links%3A%0A3.%20Preferred%20Style%20%28Pure%20White%20%23FFFFFF%20%2F%20Studio%20Lifestyle%20%2F%20Full%20Retouch%29%3A">Book the $199 Growth Pack →</a>
 </article><article class="pricing-card">
 <div class="pricing-top"><span class="pricing-number">03</span></div>
 <h3>Brand Catalog Pack</h3>
 <div class="pricing-price">$499<span>USD / one-time</span></div>
 <p class="pricing-desc">A consistent look across your full product catalog.</p>
 <ul><li>45 SKUs</li><li>Dedicated Consistency + Priority Turnaround</li><li>Full Catalog Pure White, Retouch &amp; Lifestyle</li><li>PayPal USD Invoice</li></ul>
-<a class="button pricing-button" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20%24499%20Brand%20Catalog%20Pack%20%2845%20SKUs%29&amp;body=Hi%20Alan%2C%0A%0AI%27d%20like%20to%20start%20the%20%24499%20Brand%20Catalog%20Pack%20%2845%20SKUs%29.%0A%0AStore%20URL%3A%20%0AProduct%20type%3A%20%0ANotes%3A%20">Book the $499 Brand Catalog Pack →</a>
+<a class="button pricing-button" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20%24499%20Brand%20Catalog%20Pack%20%2845%20SKUs%29&amp;body=Hi%20Alan%2C%20I%20would%20like%20to%20book%20the%20%24499%20Brand%20Catalog%20Pack%20%2845%20SKUs%29.%0A%0A1.%20Store%20URL%3A%0A2.%20Catalog%20%2F%20SKU%20Folder%20Link%3A%0A3.%20Preferred%20Style%20%26%20Priority%20Notes%20%28Pure%20White%20%23FFFFFF%20%2F%20Lifestyle%20%2F%20Retouch%29%3A">Book the $499 Brand Catalog Pack →</a>
 </article>
 </div>
 <div class="pricing-marketplaces"><p>Prefer escrow protection or platform billing? Book directly through our freelance studio profiles.</p><div class="links"><a href="https://www.upwork.com/freelancers/~012ff6f7271eb871fc" target="_blank" rel="noopener">Upwork ↗</a><a href="https://www.fiverr.com/alanlin11" target="_blank" rel="noopener">Fiverr ↗</a></div></div>
 </div></section>
 <section class="section wrap process"><div class="section-head"><div><p class="eyebrow">03 / HOW IT WORKS</p><h2>Clear brief.<br><em>Clean handoff.</em></h2></div><p class="section-intro">No calls or scheduling friction. Send product photos and a short brief; receive a clean visual direction and organized final files.</p></div><div class="steps"><div><b>01</b><h3>Send your product brief</h3><p>Share existing supplier photos or studio shots for 3 SKUs along with your target marketplace.</p></div><div><b>02</b><h3>Review your $25 Paid Pilot</h3><p>$25 Paid Pilot (3 SKUs, 24-48h Async Delivery, PayPal USD). Review the lighting, retouching quality, and composition on your own products before committing to a larger package.</p></div><div><b>03</b><h3>Receive the final set</h3><p>Get high-resolution, marketplace-compliant PNG, JPG, or TIFF assets (300 DPI). The $25 Paid Pilot is delivered in 24–48 hours.</p></div></div></section>
-<section id="contact" class="contact wrap"><div><p class="eyebrow">04 / DIRECT CONTACT</p><h2>Start with a<br><em>$25 Paid Pilot.</em></h2><p class="section-intro">$25 Paid Pilot (3 SKUs, 24-48h Async Delivery, PayPal USD). Send photos of three products and tell us where you sell. We will reply by email to confirm the scope and payment details before starting work.</p></div><div class="contact-card"><p>$25 Paid Pilot</p><div class="pilot-details">3 SKUs, 24-48h Async Delivery, PayPal USD</div><label><span>Your name / brand</span><input id="name" placeholder="Your name or brand"></label><label><span>Product link or brief</span><textarea id="need" rows="4" placeholder="Tell us your product, store URL, and what you want improved."></textarea></label><button id="emailCta" class="button primary">Open email request →</button><small>Async email workflow. No phone calls required.</small></div></section>
+<section id="contact" class="contact wrap"><div><p class="eyebrow">04 / DIRECT CONTACT</p><h2>Start with a<br><em>$25 Paid Pilot.</em></h2><p class="section-intro">$25 Paid Pilot (3 SKUs, 24-48h Async Delivery, PayPal USD). Send photos of three products and tell us where you sell. We will reply by email to confirm the scope and payment details before starting work.</p></div><div class="contact-card"><p>$25 Paid Pilot</p><div class="pilot-details">3 SKUs, 24-48h Async Delivery, PayPal USD</div><label><span>Your name / brand</span><input id="name" placeholder="Your name or brand"></label><label><span>Product link or brief</span><textarea id="need" rows="4" placeholder="Tell us your product, store URL, and what you want improved."></textarea></label><button id="emailCta" class="button primary">Open email request →</button><small>Async email workflow. No phone calls required.</small><a class="contact-direct" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=PixelCraft%20%2425%20Paid%20Pilot%20%283%20SKUs%29&amp;body=Hi%20Alan%2C%20I%20would%20like%20to%20start%20the%20%2425%20Paid%20Pilot%20%283%20SKUs%29.%0A%0A1.%20Store%20URL%3A%0A2.%203%20Product%20Links%20or%20Photos%3A%0A3.%20Preferred%20Style%20%28Pure%20White%20%23FFFFFF%20%2F%20Studio%20Lifestyle%20%2F%20Glare%20Retouch%29%3A">Email a quick $25 Paid Pilot brief →</a></div></section>
 <section id="faq" class="section wrap faq"><div class="section-head"><div><p class="eyebrow">05 / FAQ</p><h2>Before we<br><em>get started.</em></h2></div></div><div class="faq-list"><details open><summary>How does the workflow work — do we need a call?</summary><p>No call is needed. Everything runs asynchronously over email: share your raw product photos (even smartphone shots) and target store dimensions, and we handle the rest.</p></details><details><summary>What is the turnaround time and what file formats do you deliver?</summary><p>The $25 Paid Pilot delivers within 24–48 hours. Final files are delivered in high-resolution PNG, JPG, or TIFF (300 DPI) formatted for Shopify, Amazon (#FFFFFF pure white), and Etsy.</p></details><details><summary>How does payment work?</summary><p>We send a simple PayPal USD invoice with transparent flat pricing — no retainers, no hidden fees, and no subscriptions.</p></details><details><summary>Do we receive full commercial rights and product confidentiality?</summary><p>Yes. Every delivered image includes 100% commercial usage rights for your storefront and ad campaigns, and all unreleased SKUs stay strictly confidential.</p></details></div></section>
 </main><footer class="footer wrap"><div class="brand"><span>PC/</span><b>PixelCraft Commerce Studio</b></div><p><a href="mailto:pixelcraft.commerce.studio@gmail.com">pixelcraft.commerce.studio@gmail.com</a></p><p>© 2026 PixelCraft Commerce Studio · Remote ecommerce imagery</p></footer>
 <script src="script.js?v=cb025"></script>
