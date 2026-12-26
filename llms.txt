@@ -7,6 +7,7 @@
 - **Beauty & Jewelry Retouching**: Micro-dust cleanup, metallic and glass glare control, natural reflection preservation, and sRGB color accuracy across SKU variants.
 - **Shopify & DTC Storefront Retouching**: Unified collection-grid cropping, matched shadow direction and exposure, preserved material textures, and fast-loading WebP + JPG exports named by SKU and view.
 - **Amazon FBA Main Image Compliance Retouching**: True pure white #FFFFFF backgrounds, crisp hand-checked edges, 85% frame-fill, natural contact shadows, and consistent framing and color across parent and child ASINs.
+- **Apparel Ghost Mannequin & Flat-Lay Retouching**: 3D ghost mannequin and seamless neck-joint compositing, symmetrical garment shaping and wrinkle smoothing, cross-colorway color calibration, and pure white #FFFFFF or soft neutral gray flat-lay consistency.
 
 ## Transparent USD Batch Pricing (PayPal USD Invoice)
 - **Paid Pilot**: $25 USD for 3 SKUs (1 business day async turnaround)
@@ -27,4 +28,5 @@
 - [Jewelry & Watch Retouching](https://longlin1120.github.io/pixelcraft-commerce-studio/jewelry-and-watch-retouching/): Metallic reflection cleanup, gemstone and dial clarity, macro dust and micro-scratch removal, pure-white cutouts and lifestyle scenes, and B2B buyer FAQs for fine jewelry and watch brands.
 - [Pricing & Workflow](https://longlin1120.github.io/pixelcraft-commerce-studio/pricing-and-workflow/): Transparent three-tier retouching comparison, written async submission checklist, 4-step email workflow, interactive SKU estimator, and buyer FAQs.
 - [Amazon Main Image Compliance Retouching](https://longlin1120.github.io/pixelcraft-commerce-studio/amazon-main-image-compliance/): True pure white #FFFFFF (RGB 255,255,255) background cutouts, 85% frame-fill and square crop geometry, natural grounding contact shadows, glare and dust cleanup, multi-SKU color consistency, and B2B buyer FAQs for Amazon FBA sellers.
+- [Apparel Ghost Mannequin & Flat-Lay Retouching](https://longlin1120.github.io/pixelcraft-commerce-studio/apparel-ghost-mannequin-and-flatlay/): 3D ghost mannequin and seamless neck-joint compositing, symmetrical garment shaping, cross-colorway color calibration, pure white #FFFFFF and soft neutral gray flat-lay consistency, and B2B buyer FAQs for Shopify, Amazon and DTC fashion catalogs.
 - [Privacy Policy](https://longlin1120.github.io/pixelcraft-commerce-studio/privacy/): Client asset confidentiality and data handling policy.
