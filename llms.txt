@@ -23,4 +23,5 @@
 - [Amazon Product Photo Editing](https://longlin1120.github.io/pixelcraft-commerce-studio/amazon-product-photo-editing/): Pure-white RGB(255,255,255) cutout standards, workflow, and B2B buyer FAQs for Amazon sellers.
 - [Beauty & Jewelry Retouching](https://longlin1120.github.io/pixelcraft-commerce-studio/beauty-jewelry-retouching/): Glare control, dust cleanup, texture preservation, and B2B buyer FAQs for beauty and jewelry brands.
 - [Shopify & DTC Product Photo Retouching](https://longlin1120.github.io/pixelcraft-commerce-studio/shopify-dtc-product-photo-retouching/): Collection grid alignment, sRGB variant color matching, WebP/JPG exports, and B2B buyer FAQs for Shopify DTC brands.
+- [Pricing & Workflow](https://longlin1120.github.io/pixelcraft-commerce-studio/pricing-and-workflow/): Transparent three-tier retouching comparison, written async submission checklist, 4-step email workflow, interactive SKU estimator, and buyer FAQs.
 - [Privacy Policy](https://longlin1120.github.io/pixelcraft-commerce-studio/privacy/): Client asset confidentiality and data handling policy.
