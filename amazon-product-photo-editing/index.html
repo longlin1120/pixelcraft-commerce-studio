@@ -13,7 +13,7 @@
 <meta property="og:title" content="Amazon Product Photo Editing & #FFFFFF Pure-White Cutouts - PixelCraft Commerce Studio">
 <meta property="og:description" content="Compliant #FFFFFF pure-white Amazon main image cutouts, natural grounding shadows, 2000px+ zoom-ready framing, and 24-hour bulk turnaround. Start with 1 free sample retouch.">
 <meta property="og:url" content="https://longlin1120.github.io/pixelcraft-commerce-studio/amazon-product-photo-editing/">
-<meta property="og:image" content="https://longlin1120.github.io/pixelcraft-commerce-studio/assets/samples/PixelCraft_Sample03_PureWhiteCutout_1080x1080.png">
+<meta property="og:image" content="https://longlin1120.github.io/pixelcraft-commerce-studio/assets/seo/amazon-whitebg-hero-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -108,6 +108,16 @@ footer{border-top:1px solid #e5e0d5;padding:24px 0 40px;font-size:13px;color:#5a
   .specs-box ul,.v-grid,.tiers{grid-template-columns:1fr}
   .cta-band{padding:24px 20px}
 }
+
+.btn-copy{background:#fff;color:#0f172a;border:1.5px solid #0f172a;border-radius:10px;padding:12px 18px;font-size:14px;font-weight:700;cursor:pointer;transition:background .15s,color .15s}
+.btn-copy:hover{background:#0f172a;color:#fff}
+.copy-toast{display:inline-block;margin-left:8px;font-size:13px;font-weight:600;color:#854d0e}
+.seo-showcase{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:28px 0 32px}
+.seo-fig{margin:0;background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.seo-fig img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
+.seo-fig figcaption{padding:12px 16px;font-size:13px;color:#475569;font-weight:600}
+@media(max-width:760px){.seo-showcase{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -132,6 +142,7 @@ footer{border-top:1px solid #e5e0d5;padding:24px 0 40px;font-size:13px;color:#5a
     <div class="hero-actions">
       <a class="btn-gold" href="mailto:pixelcraft.commerce.studio@gmail.com?subject=Free%20Amazon%20Pure-White%20Sample%20Retouch%20-%20PixelCraft&amp;body=Hi%20Alan%2C%0A%0AHere%20is%201%20product%20photo%20(or%20ASIN%20%2F%20store%20link)%20for%20a%20free%20%23FFFFFF%20pure-white%20sample%20retouch%3A%0A-%20Store%20%2F%20Brand%3A%20%0A-%20Estimated%20SKU%20count%3A%20%0A%0AThanks!">Try 1 Free Sample Retouch &rarr;</a>
       <a class="btn-navy" href="../#sku-estimator">Open SKU Price Estimator</a>
+      <button type="button" class="btn-copy js-copy-brief">Copy Inquiry Brief</button><span class="copy-toast js-copy-toast" aria-live="polite"></span>
     </div>
   </section>
 
@@ -145,6 +156,17 @@ footer{border-top:1px solid #e5e0d5;padding:24px 0 40px;font-size:13px;color:#5a
 <li>Accepts RAW, PSD, TIFF, PNG, and JPG; delivers web-ready JPG/PNG plus layered PSD on request</li>
 <li>100% async written email workflow with PayPal USD Invoice and zero phone calls</li>
     </ul>
+  </section>
+
+    <section class="seo-showcase" aria-label="Dedicated vertical visual showcase">
+    <figure class="seo-fig">
+      <img src="../assets/seo/amazon-whitebg-hero-1200x630.png" alt="PixelCraft Amazon Pure White #FFFFFF Cutout Hero Before and After Illustrative Sample" width="1200" height="630" loading="eager">
+      <figcaption>Amazon #FFFFFF Pure-White Main Image Spec (1200x630 Illustrative Sample)</figcaption>
+    </figure>
+    <figure class="seo-fig">
+      <img src="../assets/seo/amazon-infographic-spec-1200x630.png" alt="PixelCraft Amazon E-Commerce Spec and Infographic Retouching Illustrative Sample" width="1200" height="630" loading="lazy">
+      <figcaption>Marketplace Compliance & Clean Grounding Shadow Spec (1200x630)</figcaption>
+    </figure>
   </section>
 
   <section class="v-grid" aria-label="Visual proof samples">
@@ -195,5 +217,38 @@ footer{border-top:1px solid #e5e0d5;padding:24px 0 40px;font-size:13px;color:#5a
     <span><a href="../">Home</a> &middot; <a href="../samples/">Samples</a> &middot; <a href="../amazon-product-photo-editing/">Amazon Cutouts</a> &middot; <a href="../beauty-jewelry-retouching/">Beauty &amp; Jewelry</a> &middot; <a href="../privacy/">Privacy</a></span>
   </div>
 </footer>
+<script>
+(function(){
+  var brief = "To: pixelcraft.commerce.studio@gmail.com\nSubject: Free Amazon Pure-White Sample Retouch - PixelCraft\n\nHi Alan,\n\nI would like to request 1 free #FFFFFF pure-white sample retouch (or book a $25 Paid Pilot / 3 SKUs):\n- Store / Brand URL: \n- ASIN or Product Photo Link: \n- Estimated SKU Count: \n- Goal: Pure-White #FFFFFF Cutout / Shadow Polish / Marketplace Spec\n\nThanks!";
+  document.querySelectorAll('.js-copy-brief').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var toast = btn.parentElement.querySelector('.js-copy-toast');
+      function ok(){
+        btn.textContent = 'Copied Brief!';
+        if (toast) toast.textContent = 'Paste into Gmail or Outlook.';
+        setTimeout(function(){
+          btn.textContent = 'Copy Inquiry Brief';
+          if (toast) toast.textContent = '';
+        }, 3000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(brief).then(ok).catch(function(){
+          var ta = document.createElement('textarea'); ta.value = brief;
+          ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch(e) {}
+          document.body.removeChild(ta); ok();
+        });
+      } else {
+        var ta = document.createElement('textarea'); ta.value = brief;
+        ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch(e) {}
+        document.body.removeChild(ta); ok();
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>
